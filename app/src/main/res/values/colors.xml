@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_dark">#0F172A</color> <!-- Soft Black / Dark Blue -->
+    <color name="primary_light">#1E293B</color> <!-- Deep Slate for Cards -->
+    <color name="accent_blue">#2575FC</color> <!-- Neon Blue -->
+    <color name="accent_purple">#6A11CB</color> <!-- Deep Purple -->
+    <color name="modern_blue_slate">#334155</color>
+    <color name="indigo_accent">#4F46E5</color>
+
+    <!-- Gradient Colors -->
+    <color name="grad_start">#6A11CB</color>
+    <color name="grad_end">#2575FC</color>
+
+    <!-- Text & Surface -->
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#E2E8F0</color>
+    <color name="hint_color">#94A3B8</color>
+    <color name="whatsapp_green">#25D366</color>
+</resources>
